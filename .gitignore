@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+jobs.json
+.vscode/
+.idea/
+*.log
+.env.*
+!.env.example
